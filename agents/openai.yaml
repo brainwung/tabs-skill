@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tabs Skill"
+  short_description: "Tabs component style rules"
+  default_prompt: "Use $tabs-skill to implement tabs that match the required visual specification."
